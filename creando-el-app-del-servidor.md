@@ -1,0 +1,1 @@
+Se crean las primeras clases de la aplicación servidor, las cuales son: los objetos del Domain, la GUI básica que permite agregar o quitar "DiskNodes", y también se crea el ControllerNode que será el nodo maestro en esta simulación de RAID 5
