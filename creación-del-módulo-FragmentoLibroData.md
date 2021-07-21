@@ -1,0 +1,2 @@
+el ControllerNode particiona los libros y esos fragmentos se guardan aleatoriamento en los discos activos, que mínimo deben ser 3
+se tieneun disco de backup el número uno que siempre guardará los libros unificados
