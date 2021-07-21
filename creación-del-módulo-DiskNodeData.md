@@ -1,0 +1,2 @@
+en este avance, se permite establecer comunicación con una base de datos en SQL Server -localhost-
+y así controlar la lista de "discos" activos, los cuáles se pueden desactivar, debe haber un mínimo de 3 discos activos
