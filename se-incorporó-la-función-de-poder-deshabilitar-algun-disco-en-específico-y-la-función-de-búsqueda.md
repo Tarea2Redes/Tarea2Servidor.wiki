@@ -1,0 +1,1 @@
+los datos de los discos desactivados no se perderán, ya que gracias al bit de paridad se podrán obtener de los discos donde dichos datos hayan sido replicados, Además se pueden realizar búsquedas en el metadata de cada libro y el servidor retorna solo los elementos que coinciden
